@@ -1,12 +1,33 @@
 {
-  "generatedAt": "2026-11-30T06:00:46.525Z",
+  "generatedAt": "2026-12-07T06:03:11.532Z",
   "visitors": [
+    {
+      "timestamp": "2026-12-03T06:49:56.706Z",
+      "page": "/socials/",
+      "referrer": "https://l.threads.com",
+      "language": "fi",
+      "isUnique": true
+    },
+    {
+      "timestamp": "2026-12-02T13:14:08.113Z",
+      "page": "/socials/",
+      "referrer": "https://l.threads.com",
+      "language": "fi",
+      "isUnique": false
+    },
+    {
+      "timestamp": "2026-11-30T17:07:17.296Z",
+      "page": "/socials/",
+      "referrer": "https://l.threads.com",
+      "language": "fi",
+      "isUnique": false
+    },
     {
       "timestamp": "2026-11-29T22:11:29.327Z",
       "page": "/socials/",
       "referrer": "https://l.threads.com",
       "language": "fi",
-      "isUnique": true
+      "isUnique": false
     },
     {
       "timestamp": "2026-11-28T11:51:43.368Z",
@@ -5753,7 +5774,7 @@
   ],
   "stats": {
     "platform": {
-      "Unknown": 24,
+      "Unknown": 27,
       "Win32": 61,
       "Windows": 52,
       "Linux aarch64": 16,
@@ -5764,7 +5785,7 @@
       "Linux armv81": 6
     },
     "language": {
-      "fi": 17,
+      "fi": 20,
       "en": 11,
       "vi": 1,
       "fi-FI": 64,
