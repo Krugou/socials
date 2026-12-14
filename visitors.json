@@ -1,12 +1,54 @@
 {
-  "generatedAt": "2026-12-07T06:03:11.532Z",
+  "generatedAt": "2026-12-14T12:19:24.588Z",
   "visitors": [
+    {
+      "timestamp": "2026-12-13T17:15:00.709Z",
+      "page": "/socials/",
+      "referrer": "https://l.instagram.com",
+      "language": "vi",
+      "isUnique": true
+    },
+    {
+      "timestamp": "2026-12-13T17:14:37.384Z",
+      "page": "/socials/",
+      "referrer": "https://l.instagram.com",
+      "language": "vi",
+      "isUnique": false
+    },
+    {
+      "timestamp": "2026-12-11T19:43:43.147Z",
+      "page": "/socials/",
+      "referrer": "https://l.threads.com",
+      "language": "vi",
+      "isUnique": false
+    },
+    {
+      "timestamp": "2026-12-11T19:43:15.028Z",
+      "page": "/socials/",
+      "referrer": "https://l.threads.com",
+      "language": "vi",
+      "isUnique": false
+    },
+    {
+      "timestamp": "2026-12-11T18:02:40.705Z",
+      "page": "/socials/",
+      "referrer": "https://l.instagram.com",
+      "language": "en",
+      "isUnique": false
+    },
+    {
+      "timestamp": "2026-12-10T15:27:07.302Z",
+      "page": "/socials/",
+      "referrer": "https://l.threads.com",
+      "language": "fi",
+      "isUnique": false
+    },
     {
       "timestamp": "2026-12-03T06:49:56.706Z",
       "page": "/socials/",
       "referrer": "https://l.threads.com",
       "language": "fi",
-      "isUnique": true
+      "isUnique": false
     },
     {
       "timestamp": "2026-12-02T13:14:08.113Z",
@@ -5774,7 +5816,7 @@
   ],
   "stats": {
     "platform": {
-      "Unknown": 27,
+      "Unknown": 33,
       "Win32": 61,
       "Windows": 52,
       "Linux aarch64": 16,
@@ -5785,9 +5827,9 @@
       "Linux armv81": 6
     },
     "language": {
-      "fi": 20,
-      "en": 11,
-      "vi": 1,
+      "vi": 5,
+      "en": 12,
+      "fi": 21,
       "fi-FI": 64,
       "en-US": 112,
       "en-FI": 3,
