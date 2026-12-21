@@ -1,5 +1,5 @@
 # Weekly Data Report
-Generated at: 2026-12-14T12:19:22.348Z
+Generated at: 2026-12-21T00:30:56.278Z
 
 ## Recent Visitors (visitorsV2)
 **Total Unique Visitors (in this sample): 145**
@@ -8,7 +8,7 @@ Generated at: 2026-12-14T12:19:22.348Z
 #### Platform Distribution
 ```mermaid
 pie title Platforms
-    "Unknown" : 33
+    "Unknown" : 40
     "Win32" : 61
     "Windows" : 52
     "Linux aarch64" : 16
@@ -22,9 +22,9 @@ pie title Platforms
 #### Language Distribution
 ```mermaid
 pie title Languages
+    "fi" : 27
+    "en" : 13
     "vi" : 5
-    "en" : 12
-    "fi" : 21
     "fi-FI" : 64
     "en-US" : 112
     "en-FI" : 3
@@ -33,7 +33,14 @@ pie title Languages
 
 | Timestamp | Visitor ID | Platform | Language | Screen | Unique? |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-13T17:15:00.709Z | undefined | Unknown | vi | undefined | ✅ |
+| 2026-12-18T19:26:55.774Z | undefined | Unknown | fi | undefined | ✅ |
+| 2026-12-15T19:29:26.573Z | undefined | Unknown | fi | undefined | — |
+| 2026-12-15T19:29:07.817Z | undefined | Unknown | fi | undefined | — |
+| 2026-12-15T14:20:09.582Z | undefined | Unknown | fi | undefined | — |
+| 2026-12-15T13:55:06.587Z | undefined | Unknown | fi | undefined | — |
+| 2026-12-15T13:43:34.776Z | undefined | Unknown | fi | undefined | — |
+| 2026-12-15T11:38:07.834Z | undefined | Unknown | en | undefined | — |
+| 2026-12-13T17:15:00.709Z | undefined | Unknown | vi | undefined | — |
 | 2026-12-13T17:14:37.384Z | undefined | Unknown | vi | undefined | — |
 | 2026-12-11T19:43:43.147Z | undefined | Unknown | vi | undefined | — |
 | 2026-12-11T19:43:15.028Z | undefined | Unknown | vi | undefined | — |
