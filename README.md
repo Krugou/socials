@@ -1,6 +1,8 @@
 # Aleksi Nokelainen: socials
 
-Personal link page and portfolio entry point, live at **https://krugou.github.io/socials/**.
+Personal link page and portfolio entry point, live at **https://krugou.github.io/**.
+
+> **Moved.** The site is now built from [Krugou/krugou.github.io](https://github.com/Krugou/krugou.github.io); make changes there. This repository publishes a redirect from `/socials/` (the `redirect/` folder) and runs the weekly data export.
 
 It lists social profiles, a featured project (AuroraWatcher) and an accordion of personal project sites with a short description, tech tags and a source link for each. The site is available in English and Finnish.
 
@@ -60,6 +62,6 @@ Deploy updated rules with `firebase deploy --only firestore:rules` after changin
 
 ## Deployment
 
-Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. `pr-check.yml` runs lint, type-check, build and the Playwright tests on pull requests and pushes to `main`.
+Pushing to `main` runs `.github/workflows/deploy.yml`, which publishes `redirect/` to GitHub Pages. `pr-check.yml` runs lint, type-check, build and the Playwright tests on pull requests and pushes to `main`.
 
 `weekly-data-export.yml` runs every Monday and publishes the generated visitor report to the `data-reports` branch (not `main`), so it does not trigger a deploy.

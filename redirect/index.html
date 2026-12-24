@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Moved to krugou.github.io</title>
+    <link rel="canonical" href="https://krugou.github.io/" />
+    <script>
+      // Keeps the rest of the address: /socials/repositories goes to /repositories
+      const path = location.pathname.replace(/^\/socials(?=\/|$)/, '').replace(/^\/+/, '/');
+      location.replace(location.origin + (path || '/') + location.search + location.hash);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://krugou.github.io/" /></noscript>
+  </head>
+  <body>
+    <p>This page has moved to <a href="https://krugou.github.io/">krugou.github.io</a>.</p>
+  </body>
+</html>
